@@ -1,0 +1,8 @@
+Flask>=2.2,<3.0
+tensorflow>=2.11,<3.0
+keras>=2.11,<3.0
+numpy>=1.23
+Pillow>=9.0
+h5py>=3.7
+# Optional (only if deploying with a WSGI server)
+# gunicorn>=20.0
