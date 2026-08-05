@@ -9,7 +9,7 @@ Requirements
 Dataset
 - Add dataset link here: <https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset>
 
-- Kaggle notebook: <https://www.kaggle.com/code/ashutoshsingh03/brain-tumor?scriptVersionId=273110780>
+- Kaggle notebook: <https://www.kaggle.com/code/ashutoshsingh03/brain-tumor>
 
 Quick start
 1. Create and activate a virtual environment:
